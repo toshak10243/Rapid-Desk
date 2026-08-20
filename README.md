@@ -272,18 +272,3 @@ Unauthorized copying, distribution, modification, or commercial use is not permi
 
 
 
-Isko root ke `README.md` me rakhna:
-
-
-```text
-Rapid desk/
-├── README.md
-├── rapid_desk_app/
-├── rapid_desk_backend/
-└── rapid_desk_frontend/
-
-Phir:
-
-git add README.md
-git commit -m "Add project documentation"
-git push
